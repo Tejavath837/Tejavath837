@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Rohith Tejavath 👋
 
-<!--
-**Tejavath837/Tejavath837** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning cloud engineering and building a foundation in cloud infrastructure. I learn by creating practical projects while strengthening my skills in AWS, Linux, networking, Terraform, and Docker.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Cloud Cost Optimizer using AI](https://github.com/Tejavath837/cloud-cost-optimizer-using-ai) — A Python project exploring AI-assisted cloud cost optimization.
+- [Crop Recommendation System](https://github.com/Tejavath837/crop-recommendation-system) — A Random Forest project that recommends crops from agricultural input data.
+
+## Currently learning
+
+AWS · Linux · Networking · Terraform · Docker
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/rohith-tejavath-923093376/) · [GitHub](https://github.com/Tejavath837)
